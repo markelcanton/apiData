@@ -1,0 +1,110 @@
+{
+  "communities": [
+    { "name": "Bilbao", "cities": ["Sani", "Zentro"] },
+    { "name": "Cantabria", "cities": ["Torrelavega", "Santander", "Cabezón de la Sal"] },
+    { "name": "Gipuzkoa", "cities": ["Tolosa"] },
+    { "name": "Castilla y León", "cities": ["Valladolid"] },
+    { "name": "Asturias", "cities": ["Avilés", "Gijón"] },
+    { "name": "Araba/Álava", "cities": ["Vitoria"] },
+    { "name": "La Rioja", "cities": ["Logroño"] },
+    { "name": "Aragón", "cities": ["Zaragoza"] }
+  ],
+  "stores": [
+    {
+      "storeName": "Bilbao",
+      "community": "Bilbao",
+      "phone": "656589929",
+      "whatsappUrl": "",
+      "colorHex": "#E65C01",
+      "keywords": ["sani"]
+    },
+    {
+      "storeName": "Bilbao Zentro",
+      "community": "Bilbao",
+      "phone": "656589929",
+      "whatsappUrl": "",
+      "colorHex": "#FEDD00",
+      "keywords": ["zentro"]
+    },
+    {
+      "storeName": "Torrelavega",
+      "community": "Cantabria",
+      "phone": "613177125",
+      "whatsappUrl": "https://chat.whatsapp.com/DPuBHdl1JN1Cibd2Iv232L",
+      "colorHex": "#108A24",
+      "keywords": ["torrelavega"]
+    },
+    {
+      "storeName": "Santander",
+      "community": "Cantabria",
+      "phone": "659236919",
+      "whatsappUrl": "https://chat.whatsapp.com/DPuBHdl1JN1Cibd2Iv232L",
+      "colorHex": "#009992",
+      "keywords": ["santander"]
+    },
+    {
+      "storeName": "Cabezón de la Sal",
+      "community": "Cantabria",
+      "phone": "618548381",
+      "whatsappUrl": "https://chat.whatsapp.com/HUndLDl8pbNJAnjxJkx2NG",
+      "colorHex": "#8A857E",
+      "keywords": ["cabezón", "cabezon"]
+    },
+    {
+      "storeName": "Tolosa",
+      "community": "Gipuzkoa",
+      "phone": "688655342",
+      "whatsappUrl": "",
+      "colorHex": "#DE0218",
+      "keywords": ["tolosa", "gipuzkoa"]
+    },
+    {
+      "storeName": "Valladolid",
+      "community": "Castilla y León",
+      "phone": "641557735",
+      "whatsappUrl": "",
+      "colorHex": "#752D87",
+      "keywords": ["valladolid"]
+    },
+    {
+      "storeName": "Avilés",
+      "community": "Asturias",
+      "phone": "628279483",
+      "whatsappUrl": "https://chat.whatsapp.com/ImxJoOBVhsUCq7gmVjd9F1",
+      "colorHex": "#EAEAEA",
+      "keywords": ["avilés", "aviles"]
+    },
+    {
+      "storeName": "Vitoria",
+      "community": "Araba/Álava",
+      "phone": "608799723",
+      "whatsappUrl": "",
+      "colorHex": "#003782",
+      "keywords": ["vitoria", "gasteiz"]
+    },
+    {
+      "storeName": "Logroño",
+      "community": "La Rioja",
+      "phone": "696994004",
+      "whatsappUrl": "",
+      "colorHex": "#F49886",
+      "keywords": ["logroño", "logrono"]
+    },
+    {
+      "storeName": "Zaragoza",
+      "community": "Aragón",
+      "phone": "646293736",
+      "whatsappUrl": "https://chat.whatsapp.com/EYE4RekGgwu1KsaCIbI0kI",
+      "colorHex": "#14B186",
+      "keywords": ["zaragoza"]
+    },
+    {
+      "storeName": "Gijón",
+      "community": "Asturias",
+      "phone": "",
+      "whatsappUrl": "",
+      "colorHex": "#D9E97C",
+      "keywords": ["gijón", "gijon"]
+    }
+  ]
+}
