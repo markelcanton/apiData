@@ -2,6 +2,7 @@
 
 # Omit directories
 templates/
+archived/
 
 # Omit files
 index.html
