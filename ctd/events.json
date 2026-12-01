@@ -7165,8 +7165,8 @@
                                     "modality": "Standard",
                                     "storeLocation": "Santander",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Santander.",
-                                    "price": "",
+                                    "description": "Santander Standard",
+                                    "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
                                 },
@@ -7445,7 +7445,7 @@
                                     "modality": "Pokemon Go",
                                     "storeLocation": "Vitoria",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon GO en Vitoria.",
+                                    "description": "Pokémon GO Challenge Vitoria",
                                     "price": "",
                                     "registrationInterval": "",
                                     "buyTicket": ""
@@ -7714,8 +7714,8 @@
                                     "modality": "Standard",
                                     "storeLocation": "Cabezón de la Sal",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Cabezón de la Sal.",
-                                    "price": "",
+                                    "description": "Standard Cabezón",
+                                    "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
                                 },
@@ -7769,7 +7769,7 @@
                                     "modality": "Standard",
                                     "storeLocation": "Torrelavega",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Torrelavega.",
+                                    "description": "Standard Torrelavega",
                                     "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
@@ -7853,13 +7853,13 @@
                                 },
                                 {
                                     "game": "POKEMON CHALLENGE",
-                                    "startHour": "11:00h",
+                                    "startHour": "10:30h",
                                     "modality": "Challenge",
                                     "storeLocation": "Sani",
                                     "imageResName": "pokemon_bg",
                                     "description": "Pokémon Challenge en Bilbao.",
-                                    "price": "",
-                                    "registrationInterval": "",
+                                    "price": "15€",
+                                    "registrationInterval": "10:00h - 10:25h",
                                     "buyTicket": ""
                                 },
                                 {
@@ -8005,8 +8005,8 @@
                                     "modality": "Standard",
                                     "storeLocation": "Tolosa",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Tolosa.",
-                                    "price": "",
+                                    "description": "Tolosa Standard",
+                                    "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
                                 },
@@ -8027,7 +8027,7 @@
                                     "modality": "Standard",
                                     "storeLocation": "Vitoria",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Torneo de Pokémon TCG en Distrito Zero Vitoria.",
+                                    "description": "Standard Vitoria",
                                     "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
@@ -8078,13 +8078,13 @@
                                 },
                                 {
                                     "game": "POKEMON",
-                                    "startHour": "10:30h",
+                                    "startHour": "11:00h",
                                     "modality": "Standard",
                                     "storeLocation": "Zentro",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Bilbao.",
+                                    "description": "Zentro Semanal",
                                     "price": "7,50€",
-                                    "registrationInterval": "",
+                                    "registrationInterval": "10:30h - 11:00h",
                                     "buyTicket": ""
                                 },
                                 {
@@ -8197,8 +8197,8 @@
                                     "modality": "Standard",
                                     "storeLocation": "Valladolid",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Valladolid.",
-                                    "price": "",
+                                    "description": "Standard Valladolid",
+                                    "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
                                 },
@@ -8674,8 +8674,8 @@
                                     "modality": "Standard",
                                     "storeLocation": "Santander",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Santander.",
-                                    "price": "",
+                                    "description": "Santander Standard",
+                                    "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
                                 },
@@ -8954,8 +8954,8 @@
                                     "modality": "Pokemon Go",
                                     "storeLocation": "Vitoria",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon GO en Vitoria.",
-                                    "price": "",
+                                    "description": "Standard Vitoria",
+                                    "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
                                 },
@@ -9245,8 +9245,8 @@
                                     "modality": "Standard",
                                     "storeLocation": "Cabezón de la Sal",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Cabezón de la Sal.",
-                                    "price": "",
+                                    "description": "Standard Cabezón",
+                                    "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
                                 },
@@ -9311,7 +9311,7 @@
                                     "modality": "Standard",
                                     "storeLocation": "Torrelavega",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Torrelavega.",
+                                    "description": "Standard Torrelavega",
                                     "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
@@ -9383,14 +9383,14 @@
                                     "buyTicket": ""
                                 },
                                 {
-                                    "game": "POKEMON EVENTO SOLIDARIO",
-                                    "startHour": "11:00h",
-                                    "modality": "Especial",
+                                    "game": "POKEMON SOLIDARIO",
+                                    "startHour": "10:30h",
+                                    "modality": "Standard",
                                     "storeLocation": "Sani",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon Evento Solidario en Bilbao.",
-                                    "price": "",
-                                    "registrationInterval": "",
+                                    "description": "Standard Benéfico de Pokémon. Dona 2 paquetes de alimentos y llévate sobres aunque no participes.",
+                                    "price": "Gratis",
+                                    "registrationInterval": "10:00h - 10:25h",
                                     "buyTicket": ""
                                 },
                                 {
@@ -9547,8 +9547,8 @@
                                     "modality": "Standard",
                                     "storeLocation": "Tolosa",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Tolosa.",
-                                    "price": "",
+                                    "description": "Tolosa Standard",
+                                    "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
                                 },
@@ -9569,7 +9569,7 @@
                                     "modality": "Challenge",
                                     "storeLocation": "Vitoria",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon Challenge en Vitoria.",
+                                    "description": "Standard Vitoria",
                                     "price": "15€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
@@ -9620,13 +9620,13 @@
                                 },
                                 {
                                     "game": "POKEMON",
-                                    "startHour": "10:30h",
+                                    "startHour": "11:00h",
                                     "modality": "Standard",
                                     "storeLocation": "Zentro",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Bilbao.",
+                                    "description": "Zentro Standard",
                                     "price": "7,50€",
-                                    "registrationInterval": "",
+                                    "registrationInterval": "10:30h - 11:00h",
                                     "buyTicket": ""
                                 },
                                 {
@@ -9750,8 +9750,8 @@
                                     "modality": "Standard",
                                     "storeLocation": "Valladolid",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Valladolid.",
-                                    "price": "",
+                                    "description": "Standard Valladolid",
+                                    "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
                                 },
@@ -10359,8 +10359,8 @@
                                     "modality": "Standard",
                                     "storeLocation": "Santander",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Santander.",
-                                    "price": "",
+                                    "description": "Santander Standard",
+                                    "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
                                 },
@@ -10650,7 +10650,7 @@
                                     "modality": "Pokemon Go",
                                     "storeLocation": "Vitoria",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon GO en Vitoria.",
+                                    "description": "Pokémon GO Challenge Vitoria",
                                     "price": "",
                                     "registrationInterval": "",
                                     "buyTicket": ""
@@ -10930,8 +10930,8 @@
                                     "modality": "Standard",
                                     "storeLocation": "Cabezón de la Sal",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Cabezón de la Sal.",
-                                    "price": "",
+                                    "description": "Standard Cabezón",
+                                    "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
                                 },
@@ -10996,7 +10996,7 @@
                                     "modality": "Standard",
                                     "storeLocation": "Torrelavega",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Torrelavega.",
+                                    "description": "Standard Torrelavega",
                                     "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
@@ -11091,13 +11091,13 @@
                                 },
                                 {
                                     "game": "POKEMON",
-                                    "startHour": "11:00h",
+                                    "startHour": "10:30h",
                                     "modality": "Standard",
                                     "storeLocation": "Sani",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Bilbao.",
-                                    "price": "",
-                                    "registrationInterval": "",
+                                    "description": "Sani Semanal",
+                                    "price": "7,50€",
+                                    "registrationInterval": "10:00h - 10:25h",
                                     "buyTicket": ""
                                 },
                                 {
@@ -11243,8 +11243,8 @@
                                     "modality": "Standard",
                                     "storeLocation": "Tolosa",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Tolosa.",
-                                    "price": "",
+                                    "description": "Tolosa Standard",
+                                    "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
                                 },
@@ -11265,7 +11265,7 @@
                                     "modality": "Standard",
                                     "storeLocation": "Vitoria",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Torneo de Pokémon TCG en Distrito Zero Vitoria.",
+                                    "description": "Standard Vitoria",
                                     "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
@@ -11342,9 +11342,9 @@
                                     "modality": "Challenge",
                                     "storeLocation": "Zentro",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon Challenge en Bilbao.",
-                                    "price": "",
-                                    "registrationInterval": "",
+                                    "description": "Challenge Zentro Diciemnre",
+                                    "price": "15€",
+                                    "registrationInterval": "10:30h - 11:00h",
                                     "buyTicket": ""
                                 },
                                 {
@@ -11457,8 +11457,8 @@
                                     "modality": "Standard",
                                     "storeLocation": "Valladolid",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Valladolid.",
-                                    "price": "",
+                                    "description": "Standard Valladolid",
+                                    "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
                                 },
@@ -12143,8 +12143,8 @@
                                     "modality": "Challenge",
                                     "storeLocation": "Santander",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon Challenge en Santander.",
-                                    "price": "",
+                                    "description": "Santander Challenge",
+                                    "price": "15€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
                                 },
@@ -12220,8 +12220,8 @@
                                     "modality": "Standard",
                                     "storeLocation": "Cabezón de la Sal",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Cabezón de la Sal.",
-                                    "price": "",
+                                    "description": "Standard Cabezón",
+                                    "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
                                 },
@@ -12286,7 +12286,7 @@
                                     "modality": "Standard",
                                     "storeLocation": "Torrelavega",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Torrelavega.",
+                                    "description": "Standard Torrelavega",
                                     "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
@@ -12392,13 +12392,13 @@
                                 },
                                 {
                                     "game": "POKEMON",
-                                    "startHour": "11:00h",
+                                    "startHour": "10:30h",
                                     "modality": "Standard",
                                     "storeLocation": "Sani",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Bilbao.",
-                                    "price": "",
-                                    "registrationInterval": "",
+                                    "description": "Sani Standard",
+                                    "price": "7,50€",
+                                    "registrationInterval": "10:00h - 10:25h",
                                     "buyTicket": ""
                                 },
                                 {
@@ -12534,7 +12534,7 @@
                                     "storeLocation": "Tolosa",
                                     "imageResName": "pokemon_bg",
                                     "description": "Pokémon Desafío de Liga en Tolosa.",
-                                    "price": "",
+                                    "price": "15€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
                                 },
@@ -12556,7 +12556,7 @@
                                     "storeLocation": "Tolosa",
                                     "imageResName": "pokemon_bg",
                                     "description": "Pokémon en Tolosa.",
-                                    "price": "",
+                                    "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
                                 },
@@ -12577,7 +12577,7 @@
                                     "modality": "Standard",
                                     "storeLocation": "Vitoria",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Torneo de Pokémon TCG en Distrito Zero Vitoria.",
+                                    "description": "Standard Vitoria",
                                     "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
@@ -12640,12 +12640,12 @@
                                 {
                                     "game": "POKEMON FINAL LIGA",
                                     "startHour": "11:00h",
-                                    "modality": "Liga",
+                                    "modality": "DZ Cup",
                                     "storeLocation": "Zentro",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon Final Liga en Bilbao.",
-                                    "price": "",
-                                    "registrationInterval": "",
+                                    "description": "Final de DZ LCup (Gold Series)",
+                                    "price": "10€",
+                                    "registrationInterval": "10:30h - 11:00h",
                                     "buyTicket": ""
                                 },
                                 {
@@ -12769,8 +12769,8 @@
                                     "modality": "Standard",
                                     "storeLocation": "Valladolid",
                                     "imageResName": "pokemon_bg",
-                                    "description": "Pokémon en Valladolid.",
-                                    "price": "",
+                                    "description": "Standard Valladolid",
+                                    "price": "7,50€",
                                     "registrationInterval": "",
                                     "buyTicket": ""
                                 },
