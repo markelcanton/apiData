@@ -24,7 +24,7 @@
       "phone": "656589929",
       "whatsappUrl": "",
       "colorHex": "#FEDD00",
-      "keywords": ["bilbaozentro", "bilbao zentro"]
+      "keywords": ["zentro"]
     },
     {
       "storeName": "Torrelavega",
@@ -35,20 +35,20 @@
       "keywords": ["torrelavega"]
     },
     {
-      "storeName": "Santander Zentro",
-      "community": "Cantabria",
-      "phone": "",
-      "whatsappUrl": "",
-      "colorHex": "#000000",
-      "keywords": ["santanderzentro", "santander zentro"]
-    },
-    {
       "storeName": "Santander",
       "community": "Cantabria",
       "phone": "659236919",
       "whatsappUrl": "https://chat.whatsapp.com/DPuBHdl1JN1Cibd2Iv232L",
       "colorHex": "#009992",
       "keywords": ["santander"]
+    },
+    {
+      "storeName": "Santander Zentro",
+      "community": "Cantabria",
+      "phone": "",
+      "whatsappUrl": "",
+      "colorHex": "#108A24",
+      "keywords": ["santanderzentro"]
     },
     {
       "storeName": "Cabezón de la Sal",
@@ -64,7 +64,7 @@
       "phone": "688655342",
       "whatsappUrl": "",
       "colorHex": "#DE0218",
-      "keywords": ["tolosa"]
+      "keywords": ["tolosa", "gipuzkoa"]
     },
     {
       "storeName": "Valladolid",
