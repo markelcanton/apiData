@@ -1,7 +1,7 @@
 {
   "communities": [
-    { "name": "Bilbao", "cities": ["Sani", "Zentro"] },
-    { "name": "Cantabria", "cities": ["Torrelavega", "Santander", "Cabezón de la Sal"] },
+    { "name": "Bilbao", "cities": ["Sani", "Bilbao Zentro"] },
+    { "name": "Cantabria", "cities": ["Torrelavega", "Santander", "Santander Zentro", "Cabezón de la Sal"] },
     { "name": "Gipuzkoa", "cities": ["Tolosa"] },
     { "name": "Castilla y León", "cities": ["Valladolid"] },
     { "name": "Asturias", "cities": ["Avilés", "Gijón"] },
@@ -16,7 +16,7 @@
       "phone": "656589929",
       "whatsappUrl": "",
       "colorHex": "#E65C01",
-      "keywords": ["sani"]
+      "keywords": ["sani", "bilbao sani"]
     },
     {
       "storeName": "Bilbao Zentro",
@@ -24,15 +24,15 @@
       "phone": "656589929",
       "whatsappUrl": "",
       "colorHex": "#FEDD00",
-      "keywords": ["zentro"]
+      "keywords": ["bilbao zentro"]
     },
     {
-      "storeName": "Torrelavega",
+      "storeName": "Santander Zentro",
       "community": "Cantabria",
-      "phone": "613177125",
+      "phone": "659236919",
       "whatsappUrl": "https://chat.whatsapp.com/DPuBHdl1JN1Cibd2Iv232L",
-      "colorHex": "#108A24",
-      "keywords": ["torrelavega"]
+      "colorHex": "#00B8A9",
+      "keywords": ["santander zentro"]
     },
     {
       "storeName": "Santander",
@@ -41,6 +41,14 @@
       "whatsappUrl": "https://chat.whatsapp.com/DPuBHdl1JN1Cibd2Iv232L",
       "colorHex": "#009992",
       "keywords": ["santander"]
+    },
+    {
+      "storeName": "Torrelavega",
+      "community": "Cantabria",
+      "phone": "613177125",
+      "whatsappUrl": "https://chat.whatsapp.com/DPuBHdl1JN1Cibd2Iv232L",
+      "colorHex": "#108A24",
+      "keywords": ["torrelavega"]
     },
     {
       "storeName": "Cabezón de la Sal",
