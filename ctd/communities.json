@@ -1,7 +1,7 @@
 {
   "communities": [
     { "name": "Bilbao", "cities": ["Sani", "Zentro"] },
-    { "name": "Cantabria", "cities": ["Torrelavega", "Santander", "Cabezón de la Sal"] },
+    { "name": "Cantabria", "cities": ["Torrelavega", "Santander", "Cabezón de la Sal", "Santander Zentro"] },
     { "name": "Gipuzkoa", "cities": ["Tolosa"] },
     { "name": "Castilla y León", "cities": ["Valladolid"] },
     { "name": "Asturias", "cities": ["Avilés", "Gijón"] },
