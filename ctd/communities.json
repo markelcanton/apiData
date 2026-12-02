@@ -1,7 +1,7 @@
 {
   "communities": [
     { "name": "Bilbao", "cities": ["Sani", "Zentro"] },
-    { "name": "Cantabria", "cities": ["Torrelavega", "Santander", "Cabezón de la Sal", "Santander Zentro"] },
+    { "name": "Cantabria", "cities": ["Torrelavega", "Santander", "Cabezón de la Sal"] },
     { "name": "Gipuzkoa", "cities": ["Tolosa"] },
     { "name": "Castilla y León", "cities": ["Valladolid"] },
     { "name": "Asturias", "cities": ["Avilés", "Gijón"] },
@@ -41,14 +41,6 @@
       "whatsappUrl": "https://chat.whatsapp.com/DPuBHdl1JN1Cibd2Iv232L",
       "colorHex": "#009992",
       "keywords": ["santander"]
-    },
-    {
-      "storeName": "Santander Zentro",
-      "community": "Cantabria",
-      "phone": "",
-      "whatsappUrl": "",
-      "colorHex": "#108A24",
-      "keywords": ["santanderzentro", "santander zentro"]
     },
     {
       "storeName": "Cabezón de la Sal",
