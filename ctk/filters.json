@@ -1,0 +1,88 @@
+{
+  "game_filters": [
+    {
+      "id": "MTG",
+      "label": "MTG",
+      "keywords": ["MTG", "MAGIC", "PAUPER", "COMMANDER", "MODERN", "PIONEER", "PREMODERN", "RCQ", "FNM"],
+      "imageRes": "mtg_bg",
+      "color": "#E65100"
+    },
+    {
+      "id": "DRAGON_BALL",
+      "label": "DRAGON BALL",
+      "keywords": ["DRAGON BALL", "DBS", "DB FUSION", "DBSCG"],
+      "imageRes": "dbs_bg",
+      "color": "#FF6F00"
+    },
+    {
+      "id": "POKEMON",
+      "label": "POKEMON",
+      "keywords": ["POKEMON", "POKEWEEN", "VGC"],
+      "imageRes": "pokemon_bg",
+      "color": "#FFCB05"
+    },
+    {
+      "id": "STAR_WARS",
+      "label": "STAR WARS",
+      "keywords": ["STAR WARS", "SW UNLIMITED", "SWU"],
+      "imageRes": "starwars_bg",
+      "color": "#1E88E5"
+    },
+    {
+      "id": "LORCANA",
+      "label": "LORCANA",
+      "keywords": ["LORCANA"],
+      "imageRes": "lorcana_bg",
+      "color": "#8E24AA"
+    },
+    {
+      "id": "GUNDAM",
+      "label": "GUNDAM",
+      "keywords": ["GUNDAM"],
+      "imageRes": "gundam_bg",
+      "color": "#E53935"
+    },
+    {
+      "id": "DIGIMON",
+      "label": "DIGIMON",
+      "keywords": ["DIGIMON", "BT-27"],
+      "imageRes": "digimon_bg",
+      "color": "#00ACC1"
+    },
+    {
+      "id": "CYBERPUNK",
+      "label": "CYBERPUNK",
+      "keywords": ["CYBERPUNK"],
+      "imageRes": "cyberpunk_bg",
+      "color": "#D81B60"
+    },
+    {
+      "id": "YUGIOH",
+      "label": "YU-GI-OH",
+      "keywords": ["YU-GI-OH", "YUGIOH"],
+      "imageRes": "yugioh_bg",
+      "color": "#5E35B1"
+    },
+    {
+      "id": "ONE_PIECE",
+      "label": "ONE PIECE",
+      "keywords": ["ONE PIECE", "OP-18", "OP18", "OP 3vs3", "EB05", "EB-05", "HEROINES BATTLE"],
+      "imageRes": "onepiece_bg",
+      "color": "#D32F2F"
+    },
+    {
+      "id": "PALWORLD",
+      "label": "PALWORLD",
+      "keywords": ["PALWORLD"],
+      "imageRes": "palworld_bg",
+      "color": "#26A69A"
+    },
+    {
+      "id": "JUEGO_LIBRE",
+      "label": "JUEGO LIBRE",
+      "keywords": ["JUEGO LIBRE", "JUEGOS DE MESA", "CARCASSONE", "NECROMUNDA", "TOLKIEN"],
+      "imageRes": "boardgames_bg",
+      "color": "#43A047"
+    }
+  ]
+}
