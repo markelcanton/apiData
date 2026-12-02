@@ -13356,24 +13356,7 @@
             "months": [
                 {
                     "month": 1,
-                    "events": [
-                        {
-                            "day": 1,
-                            "day_events": [
-                                {
-                                    "game": "trialEvent",
-                                    "startHour": "10:30h",
-                                    "modality": "Standard",
-                                    "storeLocation": "Santander Zentro",
-                                    "imageResName": "pokemon_bg",
-                                    "description": "EVENT TESTING NO OFICIAL",
-                                    "price": "7,50€",
-                                    "registrationInterval": "10:00h - 10:25h",
-                                    "buyTicket": ""
-                                }
-                            ]
-                        }
-                    ]
+                    "events": []
                 }
             ]
         }
