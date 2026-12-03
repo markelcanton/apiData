@@ -2,6 +2,12 @@
     "editions": [
         {
             "editionName": 1,
+            "actual": false,
+            "eventbriteUrl": null,
+            "soldOut": true,
+            "tournamentUrl": null,
+            "isoTimeActive": false,
+            "isoTimes": null,
             "posts": [
                 "https://www.instagram.com/p/DZx0fOpNWGS/",
                 "https://www.instagram.com/p/DZTPWK5iKK7/",
@@ -12,6 +18,33 @@
         },
         {
             "editionName": 2,
+            "actual": true,
+            "eventbriteUrl": "https://www.eventbrite.es/e/entradas-tradeitto-2-1987670199072",
+            "soldOut": false,
+            "tournamentUrl": "https://pokedoc.es/torneo?slug=-copa-tradeitto-2--mwxi94p3",
+            "isoTimeActive": true,
+            "isoTimes": {
+                "ticketsSaleIsoTime": {
+                    "active": false,
+                    "isoTime": "2026-11-13T18:00:00"
+                },
+                "vipStartIsoTime": {
+                    "active": true,
+                    "isoTime": "2026-12-19T09:00:00"
+                },
+                "generalStartIsoTime": {
+                    "active": true,
+                    "isoTime": "2026-12-19T10:00:00"
+                },
+                "tournamentStartIsoTime": {
+                    "active": true,
+                    "isoTime": "2026-12-19T11:00:00"
+                },
+                "eventEndIsoTime": {
+                    "active": true,
+                    "isoTime": "2026-12-19T19:00:00"
+                }
+            },
             "posts": [
                 "https://www.instagram.com/p/DgN6fgXhZtV/"
             ]
