@@ -16,7 +16,14 @@
       "phone": "656589929",
       "whatsappUrl": "",
       "colorHex": "#E65C01",
-      "keywords": ["sani", "bilbao sani"]
+      "keywords": ["sani", "bilbao sani"],
+      "address": {
+        "street": "Agirre Lehendakariaren Etorbidea",
+        "number": "186",
+        "postalCode": "48015",
+        "city": "Bilbao",
+        "province": "Bizkaia"
+      }
     },
     {
       "storeName": "Bilbao Zentro",
@@ -24,7 +31,14 @@
       "phone": "656589929",
       "whatsappUrl": "",
       "colorHex": "#FEDD00",
-      "keywords": ["bilbao zentro"]
+      "keywords": ["bilbao zentro"],
+      "address": {
+        "street": "",
+        "number": "",
+        "postalCode": "",
+        "city": "Bilbao",
+        "province": "Bizkaia"
+      }
     },
     {
       "storeName": "Santander Zentro",
@@ -32,7 +46,14 @@
       "phone": "",
       "whatsappUrl": "https://chat.whatsapp.com/DPuBHdl1JN1Cibd2Iv232L",
       "colorHex": "#000000",
-      "keywords": ["santander zentro"]
+      "keywords": ["santander zentro"],
+      "address": {
+        "street": "",
+        "number": "",
+        "postalCode": "",
+        "city": "Santander",
+        "province": "Cantabria"
+      }
     },
     {
       "storeName": "Santander",
@@ -40,7 +61,14 @@
       "phone": "659236919",
       "whatsappUrl": "https://chat.whatsapp.com/DPuBHdl1JN1Cibd2Iv232L",
       "colorHex": "#009992",
-      "keywords": ["santander"]
+      "keywords": ["santander"],
+      "address": {
+        "street": "",
+        "number": "",
+        "postalCode": "",
+        "city": "Santander",
+        "province": "Cantabria"
+      }
     },
     {
       "storeName": "Torrelavega",
@@ -48,7 +76,14 @@
       "phone": "613177125",
       "whatsappUrl": "https://chat.whatsapp.com/DPuBHdl1JN1Cibd2Iv232L",
       "colorHex": "#108A24",
-      "keywords": ["torrelavega"]
+      "keywords": ["torrelavega"],
+      "address": {
+        "street": "",
+        "number": "",
+        "postalCode": "",
+        "city": "Torrelavega",
+        "province": "Cantabria"
+      }
     },
     {
       "storeName": "Cabezón de la Sal",
@@ -56,7 +91,14 @@
       "phone": "618548381",
       "whatsappUrl": "https://chat.whatsapp.com/HUndLDl8pbNJAnjxJkx2NG",
       "colorHex": "#8A857E",
-      "keywords": ["cabezón", "cabezon"]
+      "keywords": ["cabezón", "cabezon"],
+      "address": {
+        "street": "",
+        "number": "",
+        "postalCode": "",
+        "city": "Cabezón de la Sal",
+        "province": "Cantabria"
+      }
     },
     {
       "storeName": "Tolosa",
@@ -64,7 +106,14 @@
       "phone": "688655342",
       "whatsappUrl": "",
       "colorHex": "#DE0218",
-      "keywords": ["tolosa", "gipuzkoa"]
+      "keywords": ["tolosa", "gipuzkoa"],
+      "address": {
+        "street": "",
+        "number": "",
+        "postalCode": "",
+        "city": "Tolosa",
+        "province": "Gipuzkoa"
+      }
     },
     {
       "storeName": "Valladolid",
@@ -72,7 +121,14 @@
       "phone": "641557735",
       "whatsappUrl": "",
       "colorHex": "#752D87",
-      "keywords": ["valladolid"]
+      "keywords": ["valladolid"],
+      "address": {
+        "street": "",
+        "number": "",
+        "postalCode": "",
+        "city": "Valladolid",
+        "province": "Valladolid"
+      }
     },
     {
       "storeName": "Avilés",
@@ -80,7 +136,14 @@
       "phone": "628279483",
       "whatsappUrl": "https://chat.whatsapp.com/ImxJoOBVhsUCq7gmVjd9F1",
       "colorHex": "#EAEAEA",
-      "keywords": ["avilés", "aviles"]
+      "keywords": ["avilés", "aviles"],
+      "address": {
+        "street": "",
+        "number": "",
+        "postalCode": "",
+        "city": "Avilés",
+        "province": "Asturias"
+      }
     },
     {
       "storeName": "Vitoria",
@@ -88,7 +151,14 @@
       "phone": "608799723",
       "whatsappUrl": "",
       "colorHex": "#003782",
-      "keywords": ["vitoria", "gasteiz"]
+      "keywords": ["vitoria", "gasteiz"],
+      "address": {
+        "street": "",
+        "number": "",
+        "postalCode": "",
+        "city": "Vitoria-Gasteiz",
+        "province": "Araba/Álava"
+      }
     },
     {
       "storeName": "Logroño",
@@ -96,7 +166,14 @@
       "phone": "696994004",
       "whatsappUrl": "",
       "colorHex": "#F49886",
-      "keywords": ["logroño", "logrono"]
+      "keywords": ["logroño", "logrono"],
+      "address": {
+        "street": "",
+        "number": "",
+        "postalCode": "",
+        "city": "Logroño",
+        "province": "La Rioja"
+      }
     },
     {
       "storeName": "Zaragoza",
@@ -104,7 +181,14 @@
       "phone": "646293736",
       "whatsappUrl": "https://chat.whatsapp.com/EYE4RekGgwu1KsaCIbI0kI",
       "colorHex": "#14B186",
-      "keywords": ["zaragoza"]
+      "keywords": ["zaragoza"],
+      "address": {
+        "street": "",
+        "number": "",
+        "postalCode": "",
+        "city": "Zaragoza",
+        "province": "Zaragoza"
+      }
     },
     {
       "storeName": "Gijón",
@@ -112,7 +196,14 @@
       "phone": "",
       "whatsappUrl": "",
       "colorHex": "#D9E97C",
-      "keywords": ["gijón", "gijon"]
+      "keywords": ["gijón", "gijon"],
+      "address": {
+        "street": "",
+        "number": "",
+        "postalCode": "",
+        "city": "Gijón",
+        "province": "Asturias"
+      }
     }
   ]
 }

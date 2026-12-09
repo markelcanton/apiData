@@ -536,6 +536,620 @@
                             ]
                         }
                     ]
+                },
+                {
+                    "month": 12,
+                    "events": [
+                        {
+                            "day": 1,
+                            "day_events": [
+                                {
+                                    "game": "Lorcana",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "lorcana_bg",
+                                    "description": "Torneo de Lorcana.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "Dragon Ball Masters",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "dragonball_bg",
+                                    "description": "Torneo de Dragon Ball Masters.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 2,
+                            "day_events": [
+                                {
+                                    "game": "Dragon Ball Fusion",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "dragonball_fusion_bg",
+                                    "description": "Torneo de Dragon Ball Fusion.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "MTG",
+                                    "startHour": "17:30h",
+                                    "modality": "Premodern",
+                                    "imageResName": "mtg_bg",
+                                    "description": "Torneo de Magic: The Gathering en formato Premodern.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 3,
+                            "day_events": [
+                                {
+                                    "game": "MTG",
+                                    "startHour": "17:00h",
+                                    "modality": "Pauper",
+                                    "imageResName": "mtg_bg",
+                                    "description": "Torneo de Magic: The Gathering en formato Pauper.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "Gundam",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "gundam_bg",
+                                    "description": "Torneo de Gundam.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 4,
+                            "day_events": [
+                                {
+                                    "game": "MTG",
+                                    "startHour": "17:00h",
+                                    "modality": "Standard",
+                                    "imageResName": "mtg_bg",
+                                    "description": "Torneo de Magic: The Gathering en formato Standard.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "Digimon",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "digimon_bg",
+                                    "description": "Torneo de Digimon TCG.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 5,
+                            "day_events": [
+                                {
+                                    "game": "Pokémon",
+                                    "startHour": "11:00h",
+                                    "modality": "Standard",
+                                    "imageResName": "pokemon_bg",
+                                    "description": "Torneo de Pokémon TCG en formato Standard.",
+                                    "price": "6€",
+                                    "registrationInterval": "10:30h - 10:55h"
+                                },
+                                {
+                                    "game": "One Piece",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "onepiece_bg",
+                                    "description": "Torneo de One Piece",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "Star Wars Unlimited",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "starwars_bg",
+                                    "description": "Torneo de Star Wars Unlimited.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "MTG",
+                                    "startHour": "17:00h",
+                                    "modality": "Legacy",
+                                    "imageResName": "mtg_bg",
+                                    "description": "Torneo de Magic: The Gathering en formato Legacy.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 6,
+                            "day_events": [
+                                {
+                                    "game": "MTG",
+                                    "startHour": "17:00h",
+                                    "modality": "Modern",
+                                    "imageResName": "mtg_bg",
+                                    "description": "Torneo de Magic: The Gathering en formato Modern.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 8,
+                            "day_events": [
+                                {
+                                    "game": "Lorcana",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "lorcana_bg",
+                                    "description": "Torneo de Lorcana.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "Dragon Ball Masters",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "dragonball_bg",
+                                    "description": "Torneo de Dragon Ball Masters.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 9,
+                            "day_events": [
+                                {
+                                    "game": "Dragon Ball Fusion",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "dragonball_fusion_bg",
+                                    "description": "Torneo de Dragon Ball Fusion.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "MTG",
+                                    "startHour": "17:30h",
+                                    "modality": "Premodern",
+                                    "imageResName": "mtg_bg",
+                                    "description": "Torneo de Magic: The Gathering en formato Premodern.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 10,
+                            "day_events": [
+                                {
+                                    "game": "MTG",
+                                    "startHour": "17:00h",
+                                    "modality": "Premodern",
+                                    "imageResName": "mtg_bg",
+                                    "description": "Torneo de Magic: The Gathering en formato Premodern.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "Gundam",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "gundam_bg",
+                                    "description": "Torneo de Gundam.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 11,
+                            "day_events": [
+                                {
+                                    "game": "MTG",
+                                    "startHour": "17:00h",
+                                    "modality": "Standard",
+                                    "imageResName": "mtg_bg",
+                                    "description": "Torneo de Magic: The Gathering en formato Standard.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "Digimon",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "digimon_bg",
+                                    "description": "Torneo de Digimon TCG.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 12,
+                            "day_events": [
+                                {
+                                    "game": "Pokémon",
+                                    "startHour": "11:00h",
+                                    "modality": "Standard",
+                                    "imageResName": "pokemon_bg",
+                                    "description": "Torneo de Pokémon TCG en formato Standard.",
+                                    "price": "6€",
+                                    "registrationInterval": "10:30h - 10:55h"
+                                },
+                                {
+                                    "game": "One Piece",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "onepiece_bg",
+                                    "description": "Torneo de One Piece",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "Star Wars Unlimited",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "starwars_bg",
+                                    "description": "Torneo de Star Wars Unlimited.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "MTG",
+                                    "startHour": "17:00h",
+                                    "modality": "Legacy",
+                                    "imageResName": "mtg_bg",
+                                    "description": "Torneo de Magic: The Gathering en formato Legacy.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 13,
+                            "day_events": [
+                                {
+                                    "game": "MTG",
+                                    "startHour": "17:00h",
+                                    "modality": "Modern",
+                                    "imageResName": "mtg_bg",
+                                    "description": "Torneo de Magic: The Gathering en formato Modern.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 14,
+                            "day_events": []
+                        },
+                        {
+                            "day": 15,
+                            "day_events": [
+                                {
+                                    "game": "Lorcana",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "lorcana_bg",
+                                    "description": "Torneo de Lorcana.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "Dragon Ball Masters",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "dragonball_bg",
+                                    "description": "Torneo de Dragon Ball Masters.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 16,
+                            "day_events": [
+                                {
+                                    "game": "Dragon Ball Fusion",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "dragonball_fusion_bg",
+                                    "description": "Torneo de Dragon Ball Fusion.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "MTG",
+                                    "startHour": "17:30h",
+                                    "modality": "Premodern",
+                                    "imageResName": "mtg_bg",
+                                    "description": "Torneo de Magic: The Gathering en formato Premodern.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 17,
+                            "day_events": [
+                                {
+                                    "game": "MTG",
+                                    "startHour": "17:00h",
+                                    "modality": "Premodern",
+                                    "imageResName": "mtg_bg",
+                                    "description": "Torneo de Magic: The Gathering en formato Premodern.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "Gundam",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "gundam_bg",
+                                    "description": "Torneo de Gundam.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 18,
+                            "day_events": [
+                                {
+                                    "game": "MTG",
+                                    "startHour": "17:00h",
+                                    "modality": "Standard",
+                                    "imageResName": "mtg_bg",
+                                    "description": "Torneo de Magic: The Gathering en formato Standard.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "Digimon",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "digimon_bg",
+                                    "description": "Torneo de Digimon TCG.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 19,
+                            "day_events": [
+                                {
+                                    "game": "Pokémon",
+                                    "startHour": "11:00h",
+                                    "modality": "Standard",
+                                    "imageResName": "pokemon_bg",
+                                    "description": "Torneo de Pokémon TCG en formato Standard.",
+                                    "price": "6€",
+                                    "registrationInterval": "10:30h - 10:55h"
+                                },
+                                {
+                                    "game": "One Piece",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "onepiece_bg",
+                                    "description": "Torneo de One Piece",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "Star Wars Unlimited",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "starwars_bg",
+                                    "description": "Torneo de Star Wars Unlimited.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "MTG",
+                                    "startHour": "17:00h",
+                                    "modality": "Legacy",
+                                    "imageResName": "mtg_bg",
+                                    "description": "Torneo de Magic: The Gathering en formato Legacy.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 20,
+                            "day_events": [
+                                {
+                                    "game": "MTG",
+                                    "startHour": "17:00h",
+                                    "modality": "Modern",
+                                    "imageResName": "mtg_bg",
+                                    "description": "Torneo de Magic: The Gathering en formato Modern.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 21,
+                            "day_events": []
+                        },
+                        {
+                            "day": 22,
+                            "day_events": [
+                                {
+                                    "game": "Lorcana",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "lorcana_bg",
+                                    "description": "Torneo de Lorcana.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "Dragon Ball Masters",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "dragonball_bg",
+                                    "description": "Torneo de Dragon Ball Masters.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 23,
+                            "day_events": [
+                                {
+                                    "game": "Dragon Ball Fusion",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "dragonball_fusion_bg",
+                                    "description": "Torneo de Dragon Ball Fusion.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "MTG",
+                                    "startHour": "17:30h",
+                                    "modality": "Premodern",
+                                    "imageResName": "mtg_bg",
+                                    "description": "Torneo de Magic: The Gathering en formato Premodern.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 26,
+                            "day_events": [
+                                {
+                                    "game": "Pokémon",
+                                    "startHour": "11:00h",
+                                    "modality": "Standard",
+                                    "imageResName": "pokemon_bg",
+                                    "description": "Torneo de Pokémon TCG en formato Standard.",
+                                    "price": "6€",
+                                    "registrationInterval": "10:30h - 10:55h"
+                                },
+                                {
+                                    "game": "One Piece",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "onepiece_bg",
+                                    "description": "Torneo de One Piece",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "Star Wars Unlimited",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "starwars_bg",
+                                    "description": "Torneo de Star Wars Unlimited.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "MTG",
+                                    "startHour": "17:00h",
+                                    "modality": "Legacy",
+                                    "imageResName": "mtg_bg",
+                                    "description": "Torneo de Magic: The Gathering en formato Legacy.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 27,
+                            "day_events": [
+                                {
+                                    "game": "MTG",
+                                    "startHour": "17:00h",
+                                    "modality": "Modern",
+                                    "imageResName": "mtg_bg",
+                                    "description": "Torneo de Magic: The Gathering en formato Modern.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 28,
+                            "day_events": []
+                        },
+                        {
+                            "day": 29,
+                            "day_events": [
+                                {
+                                    "game": "Lorcana",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "lorcana_bg",
+                                    "description": "Torneo de Lorcana.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "Dragon Ball Masters",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "dragonball_bg",
+                                    "description": "Torneo de Dragon Ball Masters.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 30,
+                            "day_events": [
+                                {
+                                    "game": "Dragon Ball Fusion",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "dragonball_fusion_bg",
+                                    "description": "Torneo de Dragon Ball Fusion.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "MTG",
+                                    "startHour": "17:30h",
+                                    "modality": "Premodern",
+                                    "imageResName": "mtg_bg",
+                                    "description": "Torneo de Magic: The Gathering en formato Premodern.",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "year": 2027,
+            "months": [
+                {
+                    "month": 1,
+                    "events": []
                 }
             ]
         }
