@@ -19,6 +19,42 @@
             "isoTime": "2026-11-23T21:50:00"
         },
         {
+            "id": "notif_vendedor4",
+            "title": "Vendedor confirmado",
+            "description": "RyucardsTCG estará en Tradeitto 2.",
+            "isoTime": "2026-12-10T00:40:00"
+        },
+        {
+            "id": "notif_vendedor5",
+            "title": "Vendedor confirmado",
+            "description": "Profesor Noak estará en Tradeitto 2. Nos traerá un montón de actividades para todos los públicos, especialmente para los más peques.",
+            "isoTime": "2026-12-10T00:41:00"
+        },
+        {
+            "id": "notif_vendedor6",
+            "title": "Vendedor confirmado",
+            "description": "@dammit.png estará en Tradeitto 2.",
+            "isoTime": "2026-12-10T00:42:00"
+        },
+        {
+            "id": "notif_vendedor7",
+            "title": "Vendedor confirmado",
+            "description": "PokeShop Center estará en Tradeitto 2.",
+            "isoTime": "2026-12-10T00:43:00"
+        },
+        {
+            "id": "notif_torneoBeneficoDZ",
+            "title": "Sorteo de una entrada de torneo",
+            "description": "¡Participa en el torneo benéfico de Distrito Zero Bilbao y entra en el sorteo de una entrada de torneo para Tradeitto 2!",
+            "isoTime": "2026-12-10T00:44:00"
+        },
+        {
+            "id": "notif_soldOutGeneral",
+            "title": "Sold out",
+            "description": "Se han agotado todas las entradas generales para Tradeitto 2. ¡Aún estás a tiempo de conseguir entrada VIP o de torneo!",
+            "isoTime": "2026-12-10T00:42:00"
+        },
+        {
             "id": "notif_entradas50",
             "title": "¡El 50% vendido!",
             "description": "Ya se ha vendido la mitad de las entradas normales para Tradeitto 2. ¿Ya tienes la tuya?",
@@ -47,6 +83,12 @@
             "title": "¡Faltan 2 semanas!",
             "description": "Ya queda muy poco, solo 14 días más para que Tradeitto 2 empiece.",
             "isoTime": "2026-12-05T10:00:00"
+        },
+        {
+            "id": "notif_7dias",
+            "title": "¡Faltan 1 semana!",
+            "description": "Ya queda muy poco, solo 7 días más para que Tradeitto 2 empiece.",
+            "isoTime": "2026-12-12T10:00:00"
         },
         {
             "id": "notif_t2_1",
@@ -93,7 +135,7 @@
         {
             "id": "notif_t2_8",
             "title": "¡Y así finaliza Tradeitto 2!",
-            "description": "¡Tradeitto 2 ha finalizado, gracias por asistir!",
+            "description": "¡Tradeitto 2 ha finalizado, gracias por asistir! Comparte toda la experiencia etiquetándonos en Instagram (@tradeitto).",
             "isoTime": "2026-12-19T19:00:00"
         }
     ]
