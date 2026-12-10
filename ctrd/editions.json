@@ -4,9 +4,9 @@
             "editionName": 1,
             "actual": false,
             "eventbriteUrl": null,
-            "soldOut": true,
+            "soldOut": null,
             "tournamentUrl": null,
-            "isoTimeActive": false,
+            "isoTimeActive": null,
             "isoTimes": null,
             "posts": [
                 "https://www.instagram.com/p/DZx0fOpNWGS/",
