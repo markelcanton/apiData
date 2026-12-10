@@ -33,9 +33,9 @@
       "colorHex": "#FEDD00",
       "keywords": ["bilbao zentro"],
       "address": {
-        "street": "",
-        "number": "",
-        "postalCode": "",
+        "street": "C. Maria Díaz de Haro Kalea",
+        "number": "27",
+        "postalCode": "48013",
         "city": "Bilbao",
         "province": "Bizkaia"
       }
@@ -48,9 +48,9 @@
       "colorHex": "#000000",
       "keywords": ["santander zentro"],
       "address": {
-        "street": "",
-        "number": "",
-        "postalCode": "",
+        "street": "C. Cádiz",
+        "number": "10",
+        "postalCode": "39002",
         "city": "Santander",
         "province": "Cantabria"
       }
@@ -63,9 +63,9 @@
       "colorHex": "#009992",
       "keywords": ["santander"],
       "address": {
-        "street": "",
-        "number": "",
-        "postalCode": "",
+        "street": "C. Alonso",
+        "number": "15",
+        "postalCode": "39010",
         "city": "Santander",
         "province": "Cantabria"
       }
@@ -78,9 +78,9 @@
       "colorHex": "#108A24",
       "keywords": ["torrelavega"],
       "address": {
-        "street": "",
-        "number": "",
-        "postalCode": "",
+        "street": "Avda. de Fernando Arce",
+        "number": "4",
+        "postalCode": "39300",
         "city": "Torrelavega",
         "province": "Cantabria"
       }
@@ -93,9 +93,9 @@
       "colorHex": "#8A857E",
       "keywords": ["cabezón", "cabezon"],
       "address": {
-        "street": "",
-        "number": "",
-        "postalCode": "",
+        "street": "Bo. la Iglesia",
+        "number": "1",
+        "postalCode": "39500",
         "city": "Cabezón de la Sal",
         "province": "Cantabria"
       }
@@ -108,9 +108,9 @@
       "colorHex": "#DE0218",
       "keywords": ["tolosa", "gipuzkoa"],
       "address": {
-        "street": "",
-        "number": "",
-        "postalCode": "",
+        "street": "Larramendi Kalea",
+        "number": "4",
+        "postalCode": "20400",
         "city": "Tolosa",
         "province": "Gipuzkoa"
       }
@@ -119,13 +119,13 @@
       "storeName": "Valladolid",
       "community": "Castilla y León",
       "phone": "641557735",
-      "whatsappUrl": "",
+      "whatsappUrl": "https://chat.whatsapp.com/FNA6HzrtA2cDvMSsgIzc9w",
       "colorHex": "#752D87",
       "keywords": ["valladolid"],
       "address": {
-        "street": "",
-        "number": "",
-        "postalCode": "",
+        "street": "C. Toreros",
+        "number": "4",
+        "postalCode": "47007",
         "city": "Valladolid",
         "province": "Valladolid"
       }
@@ -138,9 +138,9 @@
       "colorHex": "#EAEAEA",
       "keywords": ["avilés", "aviles"],
       "address": {
-        "street": "",
-        "number": "",
-        "postalCode": "",
+        "street": "C. de la Cámara",
+        "number": "75",
+        "postalCode": "33401",
         "city": "Avilés",
         "province": "Asturias"
       }
@@ -153,9 +153,9 @@
       "colorHex": "#003782",
       "keywords": ["vitoria", "gasteiz"],
       "address": {
-        "street": "",
-        "number": "",
-        "postalCode": "",
+        "street": "C. Pintor Tomás Alfaro Margolaria Kalea",
+        "number": "9",
+        "postalCode": "01008",
         "city": "Vitoria-Gasteiz",
         "province": "Araba/Álava"
       }
@@ -168,9 +168,9 @@
       "colorHex": "#F49886",
       "keywords": ["logroño", "logrono"],
       "address": {
-        "street": "",
-        "number": "",
-        "postalCode": "",
+        "street": "C. Chile",
+        "number": "3",
+        "postalCode": "26005",
         "city": "Logroño",
         "province": "La Rioja"
       }
@@ -183,9 +183,9 @@
       "colorHex": "#14B186",
       "keywords": ["zaragoza"],
       "address": {
-        "street": "",
-        "number": "",
-        "postalCode": "",
+        "street": "C. de San Juan de la Cruz",
+        "number": "19",
+        "postalCode": "50006",
         "city": "Zaragoza",
         "province": "Zaragoza"
       }
@@ -198,8 +198,8 @@
       "colorHex": "#D9E97C",
       "keywords": ["gijón", "gijon"],
       "address": {
-        "street": "",
-        "number": "",
+        "street": "C. San Bernardo",
+        "number": "71",
         "postalCode": "",
         "city": "Gijón",
         "province": "Asturias"
