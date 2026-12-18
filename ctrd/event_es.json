@@ -1,0 +1,15 @@
+{
+  "event": {
+    "aboutLabel": "ACERCA",
+    "aboutTitle": "¿Qué es Tradeitto?",
+    "aboutDesc": "Tradeitto es un evento de intercambio de TCG centrado en Pokémon creado por Pingucollects y Stra.Eevee.",
+    "whenLabel": "CUÁNDO",
+    "whenTitle": "Sábado 19 de diciembre",
+    "whenDesc": "De 10:00 a 19:00h. Con entrada VIP, desde las 9:00.",
+    "whereLabel": "DÓNDE",
+    "whereTitle": "Hotel Occidental Bilbao",
+    "whereDesc": "En la sala de eventos del hotel.",
+    "mapsRouteUrl": "https://www.google.com/maps/dir/?api=1&destination=Hotel%20Occidental%20Bilbao",
+    "mapsStartUrl": "google.navigation:q=Hotel%20Occidental%20Bilbao"
+  }
+}

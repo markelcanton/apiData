@@ -1,0 +1,46 @@
+{
+  "program": [
+    {
+      "time": "09:00 h",
+      "title": "Entrada VIP",
+      "description": "Abrimos las puertas para quienes tienen entrada VIP: una hora para recoger el pack de bienvenida y moverse con calma antes que nadie.",
+      "startIsoTime": "2026-12-19T09:00:00"
+    },
+    {
+      "time": "10:00 h",
+      "title": "Entrada general",
+      "description": "Se abre el evento para todos. Recogida del pack de bienvenida y mesas abiertas para intercambiar, jugar y conocer a la comunidad.",
+      "startIsoTime": "2026-12-19T10:00:00"
+    },
+    {
+      "time": "11:00 h",
+      "title": "Empieza el torneo",
+      "description": "Arranca el torneo de Pokémon TCG: 32 jugadores compiten por los premios.",
+      "startIsoTime": "2026-12-19T11:00:00"
+    },
+    {
+      "time": "12:00 h",
+      "title": "Megasorteo del evento",
+      "description": "Sorteamos un megapack en directo ante todos los asistentes. Tu número va incluido con la entrada: hay que estar presente para ganar.",
+      "startIsoTime": "2026-12-19T12:00:00"
+    },
+    {
+      "time": "16:00 h",
+      "title": "Concurso de preguntas",
+      "description": "¿Cuánto sabes de Pokémon? Responde bien y te llevas un sobre de premio.",
+      "startIsoTime": "2026-12-19T16:00:00"
+    },
+    {
+      "time": "17:00 h",
+      "title": "La hora del intercambio",
+      "description": "Una hora dedicada a intercambiar cartas con el resto de asistentes. Patrocinada por Pokedoc.",
+      "startIsoTime": "2026-12-19T17:00:00"
+    },
+    {
+      "time": "18:00 h",
+      "title": "Gran apertura final",
+      "description": "Cerramos el día a lo grande con una gran apertura en directo ante todos los asistentes.",
+      "startIsoTime": "2026-12-19T18:00:00"
+    }
+  ]
+}

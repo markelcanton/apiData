@@ -1,0 +1,20 @@
+{
+  "sponsors": [
+    {
+      "name": "PokeDoc",
+      "logoKey": "pokedoc",
+      "description": "Tradeitto 2 está patrocinado por PokeDoc.",
+      "webUrl": "https://pokedoc.es",
+      "socialUrl": "https://instagram.com/pokedoc_es/",
+      "socialLabel": "Instagram"
+    },
+    {
+      "name": "Ryucards",
+      "logoKey": "ryucards",
+      "description": "Tradeitto 2 está patrocinado por RyucardsTCG (de Stra.Eevee), además de asistir como vendedor.",
+      "webUrl": "https://ryucards.es",
+      "socialUrl": "https://instagram.com/ryucards",
+      "socialLabel": "Instagram"
+    }
+  ]
+}

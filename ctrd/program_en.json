@@ -1,0 +1,46 @@
+{
+  "program": [
+    {
+      "time": "09:00 h",
+      "title": "VIP Entrance",
+      "description": "We open the doors for those who have VIP entrance: an hour to receive the welcome pack and move with calm before anyone.",
+      "startIsoTime": "2026-12-19T09:00:00"
+    },
+    {
+      "time": "10:00 h",
+      "title": "General entrance",
+      "description": "The event is open for everyone. The welcome pack is being collected and open tables to trade, play and meet the community.",
+      "startIsoTime": "2026-12-19T10:00:00"
+    },
+    {
+      "time": "11:00 h",
+      "title": "The tournament starts",
+      "description": "The Pokémon TCG tournament starts: 32 players compete for the prizes.",
+      "startIsoTime": "2026-12-19T11:00:00"
+    },
+    {
+      "time": "12:00 h",
+      "title": "Event's mega-giveaway",
+      "description": "We are giving away live a megapack among all assistants. Your number is included on the ticket: you have to be there for winning.",
+      "startIsoTime": "2026-12-19T12:00:00"
+    },
+    {
+      "time": "16:00 h",
+      "title": "Quiz contest",
+      "description": "How much do you know about Pokémon? Answer correctly and you get a prize pack.",
+      "startIsoTime": "2026-12-19T16:00:00"
+    },
+    {
+      "time": "17:00 h",
+      "title": "Trade hour",
+      "description": "An hour dedicated to trade cards with the rest of assistants. Sponsored by Pokedoc.",
+      "startIsoTime": "2026-12-19T17:00:00"
+    },
+    {
+      "time": "18:00 h",
+      "title": "Grand final opening",
+      "description": "We close the day with a huge live opening with all assistants.",
+      "startIsoTime": "2026-12-19T18:00:00"
+    }
+  ]
+}

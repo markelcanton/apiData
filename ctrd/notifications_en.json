@@ -1,0 +1,145 @@
+{
+  "notifications": [
+    {
+      "id": "notif_vendedor1",
+      "title": "Vendor confirmed",
+      "description": "Friki de Nacimiento will be at Tradeitto 2. Are you going to miss it?",
+      "isoTime": "2026-11-20T23:00:00"
+    },
+    {
+      "id": "notif_vendedor2a",
+      "title": "Vendor confirmed",
+      "description": "MonarkaTCG will be at Tradeitto 2. Are you going to miss it?",
+      "isoTime": "2026-11-21T00:21:00"
+    },
+    {
+      "id": "notif_vendedor3",
+      "title": "Vendor confirmed",
+      "description": "KinelaS will be at Tradeitto 2.",
+      "isoTime": "2026-11-23T21:50:00"
+    },
+    {
+      "id": "notif_vendedor4",
+      "title": "Vendor confirmed",
+      "description": "RyucardsTCG will be at Tradeitto 2.",
+      "isoTime": "2026-12-10T00:40:00"
+    },
+    {
+      "id": "notif_vendedor5",
+      "title": "Vendor confirmed",
+      "description": "Profesor Noak will be at Tradeitto 2, bringing lots of activities for all audiences, especially the youngest.",
+      "isoTime": "2026-12-10T00:41:00"
+    },
+    {
+      "id": "notif_vendedor6",
+      "title": "Vendor confirmed",
+      "description": "@dammit.png will be at Tradeitto 2.",
+      "isoTime": "2026-12-10T00:42:00"
+    },
+    {
+      "id": "notif_vendedor7",
+      "title": "Vendor confirmed",
+      "description": "PokeShop Center will be at Tradeitto 2.",
+      "isoTime": "2026-12-10T00:43:00"
+    },
+    {
+      "id": "notif_torneoBeneficoDZ",
+      "title": "Tournament ticket giveaway",
+      "description": "Join Distrito Zero Bilbao's charity tournament and enter to win a Tradeitto 2 tournament ticket!",
+      "isoTime": "2026-12-10T00:44:00"
+    },
+    {
+      "id": "notif_soldOutGeneral",
+      "title": "Sold out",
+      "description": "All general tickets for Tradeitto 2 are sold out. VIP and tournament tickets are still available!",
+      "isoTime": "2026-12-10T00:42:00"
+    },
+    {
+      "id": "notif_entradas50",
+      "title": "50% sold!",
+      "description": "Half of the general tickets for Tradeitto 2 have already been sold. Do you have yours yet?",
+      "isoTime": "2026-11-23T21:55:00"
+    },
+    {
+      "id": "notif_contentcreator",
+      "title": "Are you a content creator?",
+      "description": "Coming to Tradeitto 2? Send us a DM on Instagram. :)",
+      "isoTime": "2026-11-20T23:05:00"
+    },
+    {
+      "id": "notif_25dias",
+      "title": "25 days left",
+      "description": "25 days until Tradeitto 2. Get your trade binder ready!",
+      "isoTime": "2026-11-24T21:15:00"
+    },
+    {
+      "id": "notif_21dias",
+      "title": "21 days left",
+      "description": "21 days until Tradeitto 2. Get your albums ready!",
+      "isoTime": "2026-11-28T10:30:00"
+    },
+    {
+      "id": "notif_2sem",
+      "title": "2 weeks left!",
+      "description": "Only 14 days left until Tradeitto 2 begins.",
+      "isoTime": "2026-12-05T10:00:00"
+    },
+    {
+      "id": "notif_7dias",
+      "title": "1 week left!",
+      "description": "Only 7 days left until Tradeitto 2 begins.",
+      "isoTime": "2026-12-12T10:00:00"
+    },
+    {
+      "id": "notif_t2_1",
+      "title": "VIPs come on in!",
+      "description": "Tradeitto 2 has started! Welcome VIP attendees.",
+      "isoTime": "2026-12-19T09:00:00",
+      "allowedTickets": ["VIP"]
+    },
+    {
+      "id": "notif_t2_2",
+      "title": "The moment has arrived!",
+      "description": "Tradeitto 2 is now open for everyone! Enjoy the second edition.",
+      "isoTime": "2026-12-19T10:00:00",
+      "allowedTickets": ["Regular", "Torneo", "Sin entrada"]
+    },
+    {
+      "id": "notif_t2_3",
+      "title": "Tournament starts!",
+      "description": "Calling all tournament trainers—who will claim victory?",
+      "isoTime": "2026-12-19T11:00:00",
+      "allowedTickets": ["Torneo"]
+    },
+    {
+      "id": "notif_t2_4",
+      "title": "Live mega-giveaway",
+      "description": "Check your ticket's Pokémon and stay tuned for the winner!",
+      "isoTime": "2026-12-19T12:00:00"
+    },
+    {
+      "id": "notif_t2_5",
+      "title": "Quiz contest",
+      "description": "How much do you know about Pokémon? Answer right and win a booster pack.",
+      "isoTime": "2026-12-19T16:00:00"
+    },
+    {
+      "id": "notif_t2_6",
+      "title": "Trade hour",
+      "description": "One hour dedicated to trading cards with everyone (sponsored by PokeDoc).",
+      "isoTime": "2026-12-19T17:00:00"
+    },
+    {
+      "id": "notif_t2_7",
+      "title": "Grand final opening",
+      "description": "Closing the event with a live pack opening with everyone!",
+      "isoTime": "2026-12-19T18:00:00"
+    },
+    {
+      "id": "notif_t2_8",
+      "title": "And that's a wrap for Tradeitto 2!",
+      "description": "Tradeitto 2 has ended—thank you for attending! Tag us on Instagram (@tradeitto).",
+      "isoTime": "2026-12-19T19:00:00"
+    }
+  ]
+}
