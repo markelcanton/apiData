@@ -91,6 +91,12 @@
       "isoTime": "2026-12-12T10:00:00"
     },
     {
+      "id": "notif_1dia",
+      "title": "¡Es mañana!",
+      "description": "Tradeitto 2 es mañana. ¿Hypeado?",
+      "isoTime": "2026-12-18T18:05:00"
+    },
+    {
       "id": "notif_t2_1",
       "title": "¡Adelante VIPs!",
       "description": "¡Tradeitto 2 ha comenzado! Damos la bienvenida a los VIPs.",
@@ -102,7 +108,7 @@
       "title": "¡Llegó el momento!",
       "description": "¡Tradeitto 2 ha comenzado para todos! Es hora de disfrutar de una segunda edición más grande y el doble de mejor.",
       "isoTime": "2026-12-19T10:00:00",
-      "allowedTickets": ["Regular", "Torneo", "Sin entrada"]
+      "allowedTickets": ["Regular", "Torneo", "General"]
     },
     {
       "id": "notif_t2_3",
