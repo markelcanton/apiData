@@ -19,7 +19,7 @@
         {
             "editionName": 2,
             "actual": true,
-            "eventbriteUrl": "https://www.eventbrite.es/e/entradas-tradeitto-2-1987670199072",
+            "eventbriteUrl": null,
             "soldOut": true,
             "tournamentUrl": "https://pokedoc.es/torneo?slug=-copa-tradeitto-2--mwxi94p3",
             "isoTimeActive": true,
