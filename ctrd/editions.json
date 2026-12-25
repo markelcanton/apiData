@@ -18,37 +18,70 @@
         },
         {
             "editionName": 2,
-            "actual": true,
+            "actual": false,
             "eventbriteUrl": null,
             "soldOut": true,
             "tournamentUrl": "https://pokedoc.es/torneo?slug=-copa-tradeitto-2--mwxi94p3",
-            "isoTimeActive": true,
+            "isoTimeActive": false,
             "isoTimes": {
                 "ticketsSaleIsoTime": {
                     "active": false,
                     "isoTime": "2026-11-13T18:00:00"
                 },
                 "vipStartIsoTime": {
-                    "active": true,
+                    "active": false,
                     "isoTime": "2026-12-19T09:00:00"
                 },
                 "generalStartIsoTime": {
-                    "active": true,
+                    "active": false,
                     "isoTime": "2026-12-19T10:00:00"
                 },
                 "tournamentStartIsoTime": {
-                    "active": true,
+                    "active": false,
                     "isoTime": "2026-12-19T11:00:00"
                 },
                 "eventEndIsoTime": {
-                    "active": true,
+                    "active": false,
                     "isoTime": "2026-12-19T19:00:00"
                 }
             },
             "posts": [
                 "https://www.instagram.com/p/DgN6fgXhZtV/",
-                "https://www.instagram.com/p/DgBBqUjos4W/"
+                "https://www.instagram.com/p/DgBBqUjos4W/",
+                "https://youtu.be/SN4pANs-ADg",
+                "https://youtu.be/BoDMbv-qogk"
             ]
+        },
+        {
+            "editionName": 3,
+            "actual": false,
+            "eventbriteUrl": null,
+            "soldOut": true,
+            "tournamentUrl": null,
+            "isoTimeActive": false,
+            "isoTimes": {
+                "ticketsSaleIsoTime": {
+                    "active": false,
+                    "isoTime": null
+                },
+                "vipStartIsoTime": {
+                    "active": false,
+                    "isoTime": null
+                },
+                "generalStartIsoTime": {
+                    "active": false,
+                    "isoTime": null
+                },
+                "tournamentStartIsoTime": {
+                    "active": false,
+                    "isoTime": null
+                },
+                "eventEndIsoTime": {
+                    "active": false,
+                    "isoTime": null
+                }
+            },
+            "posts": []
         }
     ]
 }
