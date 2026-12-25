@@ -51,37 +51,6 @@
                 "https://youtu.be/SN4pANs-ADg",
                 "https://youtu.be/BoDMbv-qogk"
             ]
-        },
-        {
-            "editionName": 3,
-            "actual": false,
-            "eventbriteUrl": null,
-            "soldOut": true,
-            "tournamentUrl": null,
-            "isoTimeActive": false,
-            "isoTimes": {
-                "ticketsSaleIsoTime": {
-                    "active": false,
-                    "isoTime": null
-                },
-                "vipStartIsoTime": {
-                    "active": false,
-                    "isoTime": null
-                },
-                "generalStartIsoTime": {
-                    "active": false,
-                    "isoTime": null
-                },
-                "tournamentStartIsoTime": {
-                    "active": false,
-                    "isoTime": null
-                },
-                "eventEndIsoTime": {
-                    "active": false,
-                    "isoTime": null
-                }
-            },
-            "posts": []
         }
     ]
 }

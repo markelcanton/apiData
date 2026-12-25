@@ -146,6 +146,12 @@
       "title": "¡Y así finaliza Tradeitto 2!",
       "description": "¡Tradeitto 2 ha finalizado, gracias por asistir! Comparte toda la experiencia etiquetándonos en Instagram (@tradeitto).",
       "isoTime": "2026-12-19T19:00:00"
+    },
+    {
+      "id": "notif_t2_ev1",
+      "title": "¡Echa un vistazo a los nuevos vídeos de Tradeitto!",
+      "description": "Puedes volver a ver los vídeos de Tradeitto 2 en YouTube e Instagram, en canales como: @mcmtuber, @mansowtcg o @tradeitto (via Instagram). ¡Nos vemos en Tradeitto 3 en 2027!",
+      "isoTime": "2026-12-25T20:05:00"
     }
   ]
 }
