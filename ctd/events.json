@@ -13356,7 +13356,1297 @@
             "months": [
                 {
                     "month": 1,
-                    "events": []
+                    "events": [
+                        {
+                            "day": 2,
+                            "day_events": [
+                                {
+                                    "game": "POKEMON",
+                                    "startHour": "10:30h",
+                                    "modality": "Standard",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "pokemon_bg",
+                                    "description": "Sani Standard",
+                                    "price": "7,50€",
+                                    "registrationInterval": "10:00h - 10:30h",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "CYBERPUNK",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "cyberpunk_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "YU-GI-OH!",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "yugioh_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 3,
+                            "day_events": [
+                                {
+                                    "game": "DRAGON BALL SUPER FUSION WORLD",
+                                    "startHour": "11:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "dbs_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "ONE PIECE",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "onepiece_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "DIGIMON",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "digimon_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 4,
+                            "day_events": [
+                                {
+                                    "game": "DRAGON BALL SUPER FUSION WORLD",
+                                    "startHour": "11:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "dbs_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "FRESH & BLOOD",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "fleshandblood_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "STAR WARS U.",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "starwars_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 5,
+                            "day_events": [
+                                {
+                                    "game": "GODZILLA TCG",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "godzilla_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "GUNDAM TCG",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "gundam_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "MTG MODERN",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 7,
+                            "day_events": [
+                                {
+                                    "game": "MTG PIONEER",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "YU-GI-OH! UNDERDOG",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "yugioh_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "ONE PIECE",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "onepiece_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 8,
+                            "day_events": [
+                                {
+                                    "game": "DRAGON BALL SUPER FUSION WORLD",
+                                    "startHour": "11:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "dbs_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "MTG FNM MODERN/MODERN 2015",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "VAMPIRO TES",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "vampire_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "LORCANA",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "lorcana_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 9,
+                            "day_events": [
+                                {
+                                    "game": "POKEMON CUP",
+                                    "startHour": "10:30h",
+                                    "modality": "Standard",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "pokemon_bg",
+                                    "description": "Cup Sani Enero (Topcut incluido)",
+                                    "price": "20€",
+                                    "registrationInterval": "10:00h - 10:30h",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "CYBERPUNK",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "cyberpunk_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "YU-GI-OH!",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "yugioh_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 10,
+                            "day_events": [
+                                {
+                                    "game": "DRAGON BALL SUPER FUSION WORLD",
+                                    "startHour": "11:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "dbs_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "ONE PIECE",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "onepiece_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "DIGIMON",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "digimon_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 11,
+                            "day_events": [
+                                {
+                                    "game": "DRAGON BALL SUPER FUSION WORLD",
+                                    "startHour": "11:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "dbs_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "FRESH & BLOOD",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "fleshandblood_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "STAR WARS U.",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "starwars_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 12,
+                            "day_events": [
+                                {
+                                    "game": "GODZILLA TCG",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "godzilla_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "GUNDAM TCG",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "gundam_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "MTG MODERN",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 13,
+                            "day_events": [
+                                {
+                                    "game": "PALWORLD TCG",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "palworld_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "DRAGON BALL SUPER MASTER",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "dbs_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "CYBERPUNK",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "cyberpunk_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "RIFTBOUND",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "riftbound_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 14,
+                            "day_events": [
+                                {
+                                    "game": "MTG PIONEER",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "YU-GI-OH! UNDERDOG",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "yugioh_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "ONE PIECE",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "onepiece_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 15,
+                            "day_events": [
+                                {
+                                    "game": "DRAGON BALL SUPER FUSION WORLD",
+                                    "startHour": "11:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "dbs_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "MTG FNM MODERN/MODERN 2015",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "VAMPIRO TES",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "vampire_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "LORCANA",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "lorcana_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 16,
+                            "day_events": [
+                                {
+                                    "game": "FRESH&BLOOD SKIRMISH",
+                                    "startHour": "10:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "fleshandblood_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "POKEMON CHALLENGE",
+                                    "startHour": "10:30h",
+                                    "modality": "Challenge",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "pokemon_bg",
+                                    "description": "Challenge Sani Enero",
+                                    "price": "15€",
+                                    "registrationInterval": "10:00h - 10:30h",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "DBSCG FW ST02 RELEASE",
+                                    "startHour": "11:00h",
+                                    "modality": "Release",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "dbs_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "MTG COMMANDER PARTY",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "CYBERPUNK",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "cyberpunk_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "YU-GI-OH!",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "yugioh_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 17,
+                            "day_events": [
+                                {
+                                    "game": "FINAL LIGA MODERN",
+                                    "startHour": "10:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "LORCANA HYPERIA CITY CHAMPIONSHIP",
+                                    "startHour": "11:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "lorcana_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "DBS FW",
+                                    "startHour": "11:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "dbs_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "ONE PIECE",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "onepiece_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "DIGIMON",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "digimon_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 18,
+                            "day_events": [
+                                {
+                                    "game": "DRAGON BALL SUPER FUSION WORLD",
+                                    "startHour": "11:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "dbs_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "FRESH & BLOOD",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "fleshandblood_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "STAR WARS U.",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "starwars_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 19,
+                            "day_events": [
+                                {
+                                    "game": "GODZILLA TCG",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "godzilla_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "GUNDAM TCG",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "gundam_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "MTG MODERN",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 20,
+                            "day_events": [
+                                {
+                                    "game": "PALWORLD TCG",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "palworld_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "DRAGON BALL SUPER MASTER",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "dbs_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "CYBERPUNK",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "cyberpunk_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "RIFTBOUND",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "riftbound_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 21,
+                            "day_events": [
+                                {
+                                    "game": "MTG PIONEER",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "YU-GI-OH! UNDERDOG",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "yugioh_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "ONE PIECE",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "onepiece_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 22,
+                            "day_events": [
+                                {
+                                    "game": "DRAGON BALL SUPER FUSION WORLD",
+                                    "startHour": "11:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "dbs_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "MTG FNM MODERN/MODERN 2015",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "VAMPIRO TES",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "vampire_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "LORCANA",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "lorcana_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 23,
+                            "day_events": [
+                                {
+                                    "game": "RIFTBOUND PRE-RIFT LEGACY RELEASE",
+                                    "startHour": "10:30h",
+                                    "modality": "Release",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "riftbound_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "POKEMON",
+                                    "startHour": "10:30h",
+                                    "modality": "Standard",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "pokemon_bg",
+                                    "description": "Sani Standard",
+                                    "price": "7,50€",
+                                    "registrationInterval": "10:00h - 10:30h",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "CYBERPUNK",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "cyberpunk_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "YU-GI-OH! INMORTAL PHOENIX RELEASE",
+                                    "startHour": "17:00h",
+                                    "modality": "Release",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "yugioh_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 24,
+                            "day_events": [
+                                {
+                                    "game": "RCQ STANDARD",
+                                    "startHour": "10:30h",
+                                    "modality": "Standard",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "DRAGON BALL SUPER FUSION WORLD",
+                                    "startHour": "11:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "dbs_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "ONE PIECE",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "onepiece_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "DIGIMON",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "digimon_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 25,
+                            "day_events": [
+                                {
+                                    "game": "DRAGON BALL SUPER FUSION WORLD",
+                                    "startHour": "11:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "dbs_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "FRESH & BLOOD",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "fleshandblood_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "STAR WARS U.",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "starwars_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 26,
+                            "day_events": [
+                                {
+                                    "game": "GODZILLA TCG",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "godzilla_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "GUNDAM TCG",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "gundam_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "MTG MODERN",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 27,
+                            "day_events": [
+                                {
+                                    "game": "PALWORLD TCG",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "palworld_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "DRAGON BALL SUPER MASTER",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "dbs_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "CYBERPUNK",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "cyberpunk_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "RIFTBOUND",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "riftbound_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 28,
+                            "day_events": [
+                                {
+                                    "game": "MTG PIONEER",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "YU-GI-OH! UNDERDOG",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "yugioh_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "ONE PIECE",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "onepiece_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 29,
+                            "day_events": [
+                                {
+                                    "game": "DRAGON BALL SUPER FUSION WORLD",
+                                    "startHour": "11:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "dbs_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "MTG NAUCTIS PRERELEASE",
+                                    "startHour": "17:00h",
+                                    "modality": "Prerelease",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "VAMPIRO TES",
+                                    "startHour": "17:30h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "vampire_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "LORCANA",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "lorcana_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 30,
+                            "day_events": [
+                                {
+                                    "game": "POKEMON PUÑOS FLUIDOS PRERELEASE",
+                                    "startHour": "10:30h",
+                                    "modality": "Prerelease",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "pokemon_bg",
+                                    "description": "Prerelease de la expansión 'Megaevolución: Puños Fluidos' de Pokémon TCG",
+                                    "price": "29,90€",
+                                    "registrationInterval": "10:00h - 10:30h",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "CYBERPUNK",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "cyberpunk_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "MTG NAUCTIS PRERELEASE",
+                                    "startHour": "17:00h",
+                                    "modality": "Prerelease",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "YU-GI-OH!",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "yugioh_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 31,
+                            "day_events": [
+                                {
+                                    "game": "DBS FW",
+                                    "startHour": "11:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "dbs_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "MTG NAUCTIS PRERELEASE",
+                                    "startHour": "11:00h",
+                                    "modality": "Prerelease",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "OP EB-06 RELEASE",
+                                    "startHour": "11:00h",
+                                    "modality": "Release",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "onepiece_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "GUNDAM GD07 RELEASE",
+                                    "startHour": "11:00h",
+                                    "modality": "Release",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "gundam_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                },
+                                {
+                                    "game": "DIGIMON",
+                                    "startHour": "18:00h",
+                                    "modality": "",
+                                    "storeLocation": "Sani",
+                                    "imageResName": "digimon_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": "",
+                                    "buyTicket": ""
+                                }
+                            ]
+                        }
+                    ]
                 }
             ]
         }
