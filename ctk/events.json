@@ -1149,7 +1149,646 @@
             "months": [
                 {
                     "month": 1,
-                    "events": []
+                    "events": [
+                        {
+                            "day": 2,
+                            "day_events": [
+                                {
+                                    "game": "POKEMON",
+                                    "startHour": "11:00h",
+                                    "modality": "Standard",
+                                    "imageResName": "pokemon_bg",
+                                    "description": "Pokémon Standard",
+                                    "price": "6€",
+                                    "registrationInterval": "10:30h - 11:00h"
+                                },
+                                {
+                                    "game": "ONE PIECE",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "onepiece_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "MTG LEGACY",
+                                    "startHour": "17:00h",
+                                    "modality": "Legacy",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "SWU",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "starwars_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 3,
+                            "day_events": [
+                                {
+                                    "game": "PIRATES PARTY 2027 Vol.1 CONSTRUCTED",
+                                    "startHour": "11:00h",
+                                    "modality": "",
+                                    "imageResName": "",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "MTG MODERN",
+                                    "startHour": "17:00h",
+                                    "modality": "Modern",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 5,
+                            "day_events": [
+                                {
+                                    "game": "LORCANA",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "lorcana_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "DBS MASTERS",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "dragonball_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 7,
+                            "day_events": [
+                                {
+                                    "game": "MTG PAUPER",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "GUNDAM",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "gundam_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 8,
+                            "day_events": [
+                                {
+                                    "game": "MTG STANDARD",
+                                    "startHour": "17:00h",
+                                    "modality": "Standard",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "DIGIMON",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "digimon_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 9,
+                            "day_events": [
+                                {
+                                    "game": "POKEMON",
+                                    "startHour": "11:00h",
+                                    "modality": "Standard",
+                                    "imageResName": "pokemon_bg",
+                                    "description": "Pokémon Standard",
+                                    "price": "6€",
+                                    "registrationInterval": "10:30h - 11:00h"
+                                },
+                                {
+                                    "game": "ONE PIECE",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "onepiece_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "MTG LEGACY",
+                                    "startHour": "17:00h",
+                                    "modality": "Legacy",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "SWU",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "starwars_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 10,
+                            "day_events": [
+                                {
+                                    "game": "MTG MODERN",
+                                    "startHour": "17:00h",
+                                    "modality": "Modern",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 12,
+                            "day_events": [
+                                {
+                                    "game": "LORCANA",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "lorcana_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "DBS MASTERS",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "dragonball_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 13,
+                            "day_events": [
+                                {
+                                    "game": "MTG PREMODERN",
+                                    "startHour": "17:00h",
+                                    "modality": "Premodern",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "DBS FUSION",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "dragonball_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 14,
+                            "day_events": [
+                                {
+                                    "game": "MTG PAUPER",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "GUNDAM",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "gundam_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 15,
+                            "day_events": [
+                                {
+                                    "game": "MTG STANDARD",
+                                    "startHour": "17:00h",
+                                    "modality": "Standard",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "DIGIMON",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "digimon_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 16,
+                            "day_events": [
+                                {
+                                    "game": "POKEMON",
+                                    "startHour": "11:00h",
+                                    "modality": "Standard",
+                                    "imageResName": "pokemon_bg",
+                                    "description": "Pokémon Standard",
+                                    "price": "6€",
+                                    "registrationInterval": "10:30h - 11:00h"
+                                },
+                                {
+                                    "game": "ONE PIECE",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "onepiece_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "MTG LEGACY",
+                                    "startHour": "17:00h",
+                                    "modality": "Legacy",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "SWU",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "starwars_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 17,
+                            "day_events": [
+                                {
+                                    "game": "MTG MODERN",
+                                    "startHour": "17:00h",
+                                    "modality": "Modern",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 19,
+                            "day_events": [
+                                {
+                                    "game": "LORCANA",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "lorcana_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "DBS MASTERS",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "dragonball_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 20,
+                            "day_events": [
+                                {
+                                    "game": "MTG PREMODERN",
+                                    "startHour": "17:00h",
+                                    "modality": "Premodern",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "DBS FUSION",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "dragonball_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 21,
+                            "day_events": [
+                                {
+                                    "game": "MTG PAUPER",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "GUNDAM",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "gundam_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 22,
+                            "day_events": [
+                                {
+                                    "game": "MTG STANDARD",
+                                    "startHour": "17:00h",
+                                    "modality": "Standard",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "DIGIMON",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "digimon_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 23,
+                            "day_events": [
+                                {
+                                    "game": "POKEMON",
+                                    "startHour": "11:00h",
+                                    "modality": "Standard",
+                                    "imageResName": "pokemon_bg",
+                                    "description": "Pokémon Standard",
+                                    "price": "6€",
+                                    "registrationInterval": "10:30h - 11:00h"
+                                },
+                                {
+                                    "game": "ONE PIECE",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "onepiece_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "MTG LEGACY",
+                                    "startHour": "17:00h",
+                                    "modality": "Legacy",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "SWU",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "starwars_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 24,
+                            "day_events": [
+                                {
+                                    "game": "MTG MODERN",
+                                    "startHour": "17:00h",
+                                    "modality": "Modern",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 26,
+                            "day_events": [
+                                {
+                                    "game": "LORCANA",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "lorcana_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "DBS MASTERS",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "dragonball_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 27,
+                            "day_events": [
+                                {
+                                    "game": "MTG PREMODERN",
+                                    "startHour": "17:00h",
+                                    "modality": "Premodern",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "DBS FUSION",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "dragonball_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 28,
+                            "day_events": [
+                                {
+                                    "game": "MTG PAUPER",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "GUNDAM",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "gundam_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 29,
+                            "day_events": [
+                                {
+                                    "game": "MTG STANDARD",
+                                    "startHour": "17:00h",
+                                    "modality": "Standard",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "DIGIMON",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "digimon_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 30,
+                            "day_events": [
+                                {
+                                    "game": "POKEMON",
+                                    "startHour": "11:00h",
+                                    "modality": "Standard",
+                                    "imageResName": "pokemon_bg",
+                                    "description": "Pokémon Standard",
+                                    "price": "6€",
+                                    "registrationInterval": "10:30h - 11:00h"
+                                },
+                                {
+                                    "game": "ONE PIECE",
+                                    "startHour": "17:00h",
+                                    "modality": "",
+                                    "imageResName": "onepiece_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "MTG LEGACY",
+                                    "startHour": "17:00h",
+                                    "modality": "Legacy",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "SWU",
+                                    "startHour": "17:15h",
+                                    "modality": "",
+                                    "imageResName": "starwars_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        },
+                        {
+                            "day": 31,
+                            "day_events": [
+                                {
+                                    "game": "PRESENTACIÓN NAUCTIS",
+                                    "startHour": "11:00h",
+                                    "modality": "",
+                                    "imageResName": "",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                },
+                                {
+                                    "game": "MTG MODERN",
+                                    "startHour": "17:00h",
+                                    "modality": "Modern",
+                                    "imageResName": "mtg_bg",
+                                    "description": "",
+                                    "price": "",
+                                    "registrationInterval": ""
+                                }
+                            ]
+                        }
+                    ]
                 }
             ]
         }
